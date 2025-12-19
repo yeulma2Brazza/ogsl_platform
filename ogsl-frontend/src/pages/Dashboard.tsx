@@ -30,7 +30,7 @@ const Dashboard: React.FC = () => {
       const statsResponse = await axios.get('http://localhost:8000/api/v1/statistics/overview/');
       const statsData = statsResponse.data;
       
-      // Récupère la liste des sources
+      // 
       const sourcesResponse = await axios.get('http://localhost:8000/api/v1/sources/');
       const total_sources = sourcesResponse.data.count;
       
